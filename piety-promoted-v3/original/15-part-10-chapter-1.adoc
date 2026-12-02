@@ -14,7 +14,7 @@
 
 MARY EVENS, a young woman of seventeen, daughter of Benjamin and Elizabeth Evens,
 of Woodbridge in Suffolk, and eldest sister of Kezia Merryweather,
-mentioned in the Ninth part of [.book-title]#Piety Promoted# was taken from the probations of time,
+mentioned in the Ninth part of [.book-title]#Piety Promoted,# was taken from the probations of time,
 on the 1st of the Eighth month, 1770:
 the following account of her close is but little altered
 from one penned by her pious and affectionate mother:
@@ -33,7 +33,7 @@ that she was afraid she should not have patience enough.
 
 On the last day which she lived, she lay pretty easy till towards noon,
 when she was seized with violent pain in her side.
-"`Dear mother,`" said she "`lift me up, I cannot breathe.`"
+"`Dear mother,`" said she, "`lift me up, I cannot breathe.`"
 The pain continued exceedingly sharp for three hours,
 during which time she was often concerned to beg for patience;
 and desired her father and me to pray for her, that she might have patience granted.

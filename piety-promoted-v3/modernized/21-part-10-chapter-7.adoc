@@ -59,7 +59,7 @@ She departed the 4th of the Twelfth month, 1805, aged fifty years.
 [.asterism]
 '''
 
-ANN PUMPHREY, wife of Stanley Pumphrey, of Worcester,
+ANN PUMPHREY--Of Ann Pumphrey, wife of Stanley Pumphrey, of Worcester,
 a memorial was drawn up by her husband, of which the following is a copy,
 somewhat abridged, but very little otherwise altered; and that only verbally,
 and principally, if not wholly, in the narrative parts.
@@ -277,18 +277,18 @@ in) informed us of the great danger they apprehended.
 One time, when they had left the house, she asked what they thought;
 whether they did not conceive her case to be dangerous?
 Not receiving an immediate answer, she added, "`You need not be afraid to tell me:
-I am prepared.`"
+I am prepared.
 The faculty are too apt to show what I consider an improper backwardness
 in making patients acquainted with their real state.
 I will tell you once for all,
 and then you will judge whether I have not great reason to be prepared.
 On Second day my mind was powerfully impressed with the message sent to king Hezekiah,
-"`Set your house in order, for you shall die, and not live.`"
+'`Set your house in order, for you shall die, and not live.`'
 It naturally affected me; but I did hope for the sake of my dear husband and children,
 that, as the term was lengthened out to him,
 the like favor might have been mercifully vouchsafed to me.
 However, on Third-day the language intelligibly was, you shall not live,
-you shall surely die.
+you shall surely die.`"
 "`So you see,`" she repeated, "`I have great cause to be prepared.`"
 
 To a near and dear relation, who had been generally with her during her illness,
@@ -329,7 +329,7 @@ but when she felt anything upon her mind, she could not refrain; "`For,`" added 
 On one of these occasions two of her cousins came,
 whom she had previously expressed a desire to see,
 and whom she had not seen during her illness; but she was so ill,
-that at first it was Judged improper to introduce them.
+that at first it was judged improper to introduce them.
 Nevertheless, as her dissolution was, to all appearance, very near at hand,
 they were admitted to the foot of the bed;
 with no other view than that they might witness the last, sad, solemn scene.
@@ -481,7 +481,7 @@ and she was favored in a particular manner with patience and resignation.
 I know it is for my refinement, and if I had a greater evidence of going well,
 I could leave all earthly things with joy;
 for it will be but a little time before those I leave behind me must go;
-yet I hope my great-Master will favor me with patience and resignation to wait his time.`"
+yet I hope my great Master will favor me with patience and resignation to wait his time.`"
 I said, that I believed she would be favored with greater assurance before leaving us.
 She answered "`Then I want nothing more, but shall be happy.`"
 One evening she said, "`I fear I have not loved my Maker so much as I ought;
@@ -652,7 +652,7 @@ He is not a hard master; but a tender Father to his children that obey him.
 I have felt him underneath many times to keep me,
 when the enemy has been endeavoring to draw me aside from my watch,
 both when in meetings as well as out.
-But, blessed, be his holy name, he has preserved me; and he will also preserve you,
+But, blessed be his holy name, he has preserved me; and he will also preserve you,
 if you obey him.`"
 
 She mourned, as has been already mentioned, over some of her relations,
