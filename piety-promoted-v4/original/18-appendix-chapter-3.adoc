@@ -3,7 +3,7 @@
 [.chapter-synopsis]
 * John Estaugh
 * Cadwalader Evans
-* Willam Levis
+* William Levis
 * Evan Evans
 * Alice Griffith
 * Sarah Pleasants
