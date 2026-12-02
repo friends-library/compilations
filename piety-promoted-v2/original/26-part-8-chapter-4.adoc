@@ -465,7 +465,7 @@ In a letter to a Friend he gives this account of it:
 [.embedded-content-document.letter]
 --
 
-He asked me many questions concerning our principles`' which I answered short,
+He asked me many questions concerning our principles, which I answered short,
 but so full that he made no objections; and I was thankful in my mind it was so,
 for it was somewhat difficult for the young man my interpreter,
 though he is always ready to assist me when I have occasion.
@@ -577,7 +577,7 @@ Nearly twenty years before his decease, he was disabled from travelling much fro
 being seized with a disorder in his head, which affected at times his understanding,
 and deprived him, for more than fourteen years of the latter part of his life, of sight.
 After the loss of which, his faculties became as strong as before,
-and his understanding perfect which continued to the last.
+and his understanding perfect, which continued to the last.
 With exemplary patience, cheerfulness and resignation, he bore great affliction of body,
 as well as deprivation of sight,
 signifying all that was laid upon him was in love and intended for his good,
@@ -641,7 +641,7 @@ This last saying he repeated with much concern,
 and then laying in a composed manner for a few hours, quietly expired at Bath,
 the 8th of the Twelfth month, 1769,
 and was buried in Friends`' burial-ground near the Friars, in Bristol,
-the 15th aged about sixty years, and a minister about forty years.
+the 15th; aged about sixty years, and a minister about forty years.
 
 [.asterism]
 '''

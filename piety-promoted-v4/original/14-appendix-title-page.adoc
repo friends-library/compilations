@@ -3,12 +3,12 @@
 
 [.heading-continuation-blurb]
 Containing Brief Biographical Notices of
-Some of the Members of the Religious Society of friends.
+Some of the Members of the Religious Society of Friends.
 
 [.section-author]
 By William and Thomas Evans
 
-[quote.epigraph, , Titus 3:5-6]
+[quote.epigraph, , Titus 3:5-7]
 ____
 Not by works of righteousness which we have done,
 but according to his mercy he saved us by the washing

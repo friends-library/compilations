@@ -53,8 +53,10 @@ The second part or volume appeared the following year, also published by John To
 It contains upwards of nine sheets, and about forty-five names,
 but they are not so methodically arranged as in the former volume.
 It has a preface by another hand, without a name,
-but [.book-title]#Whiting`'s Catalogue# has the initials "`J. R. John Tomkins,`"
-having thus engaged in an acceptable service, seems to have persevered in it to the last;
+but [.book-title]#Whiting`'s Catalogue# has the initials J. R.
+
+John Tomkins, having thus engaged in an acceptable service,
+seems to have persevered in it to the last;
 for, the first volume having been reprinted in 1703, in 1706 he published a third,
 containing ten sheets, and about forty-eight names,
 rather promiscuously placed as to date.
