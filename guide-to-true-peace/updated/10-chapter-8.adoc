@@ -4,7 +4,7 @@ footnote:[Or "`trials`", and so throughout this chapter.
 In the King James Version,
 // lint-disable invalid-characters
 the Greek word πειρασμός is generally translated "`temptations`",
-as in James 1:1-2:12, 1:14 etc.,
+as in James 1:2 and 1:12,
 but most modern English translations render this word "`trials`".]
 
 Although "`God cannot be tempted by evil, nor does He Himself tempt any man;`"^
@@ -14,7 +14,7 @@ they tend to our refinement.
 "`Therefore,`" says the apostle,
 "`count it all joy when you fall into various temptations; knowing this,
 that the trying of your faith works patience.`"^
-footnote:[James 1:2]
+footnote:[James 1:2-3]
 And in all our trials, however painful they may feel to us,
 or of whatever nature they may be, we should remember that it is said:
 "`Blessed is the man that endures temptation; for when he is tried,
