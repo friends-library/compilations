@@ -60,7 +60,7 @@ We believe that great mystery that there are three who bear record in Heaven, th
 Son, and Holy Spirit, and that these three are one in being and substance.^
 footnote:[1 John 5:7. Contrary to the various calumnies of their adversaries,
 early Friends always believed in what Christians call the Trinity.
-Their only scruple on his point had to do with adopting or insisting upon
+Their only scruple on this point had to do with adopting or insisting upon
 scholastic terms or academic definitions (like "`three distinct and separate
 persons or subsistences,`" etc.) which are not found in Scripture,
 preferring rather to stick to scriptural words in order to express spiritual things.]
@@ -78,7 +78,7 @@ outside the gates of Jerusalem; His resurrection from the dead,
 and ascension into heaven, where He is at the right hand of God the Father,
 perfect God and perfect man, the only mediator between God and man,
 and is our advocate with the Father, who ever lives to make intercession for us;^
-footnote:[Romans 8:1,34 Timothy 2:5-6, 1 John 2:1-2]
+footnote:[Romans 8:34, 1 Timothy 2:5-6, 1 John 2:1-2]
 and also shall judge both living and dead.^
 footnote:[Acts 10:42]
 All of this, and whatsoever else is recorded of Him in the sacred Scriptures,
@@ -89,7 +89,7 @@ footnote:[Colossians 2:9]
 we believe offered up Himself according to the will of the Father,
 an acceptable sacrifice to God, and became a propitiation for the sins of mankind,
 to the end of the world.^
-footnote:[Ephesians 5:1-2 John 2:2, Hebrews 10:12]
+footnote:[Ephesians 5:2, 1 John 2:2, Hebrews 10:12]
 We believe He died for all men, as all died in Adam;^
 footnote:[Romans 5:12,18]
 through whose blood God proclaims redemption and salvation to man,
@@ -103,7 +103,7 @@ and love Him for the future, to live a holy circumspect Christian life,
 and obey His commands, thereby continuing in His love.^
 footnote:[Luke 24:47, Acts 10:43 and 26:20, Ephesians 4:22-24, Romans 8:3-4,
 2 Corinthians 5:15-17, Titus 2:14, John 14:15,21,23-24 and 15:10,
-2 Timothy 2:1,19 Peter 4:1-3, James 2:12 to the end]
+2 Timothy 2:19, 1 Peter 4:1-3, James 2:12 to the end]
 
 [.alt.centered]
 === Departing from Iniquity, and the Doctrine of Perfection
@@ -122,12 +122,12 @@ and affirming His power to be stronger in man (as man cleaves to it,
 and believes to be rescued from under the power of
 Satan) than that of the devil to retain him in bondage,^
 footnote:[Romans 6:18-19, 22, 2 Corinthians 7:1,
-Ephesians 4:1,24 Thessalonians 3:13 and 4:7, Hebrews 12:1,10,14 John 4:4]
+Ephesians 4:24, 1 Thessalonians 3:13 and 4:7, Hebrews 12:10, 14; 1 John 4:4]
 we have sometimes made use of the words of Christ and His apostles,
 as "`Be perfect as your Father which is in Heaven is perfect,`"^
 footnote:[Matthew 5:48]
 and "`He that has this hope in him, purifies himself even as He is pure,`" etc.^
-footnote:[Colossians 4:1,12 John 3:3]
+footnote:[Colossians 4:12, 1 John 3:3]
 Yet we have never pretended to a moral perfection beyond
 what is contained in the above Scripture promises,
 which are sound and true in themselves,
@@ -155,7 +155,7 @@ footnote:[Hebrews 11:6, Romans 12:1-2]
 [.alt.centered]
 === Historical or Traditional Belief Not Sufficient
 
-And while we believe that although Christ thus offered up Himself once for all,
+And we believe that although Christ thus offered up Himself once for all,
 for the sins of all men to the end of the world,^
 footnote:[Hebrews 2:9 and 10:12]
 thereby rendering repentance and amendment of life prevailing with God;
@@ -199,7 +199,7 @@ footnote:[1 Corinthians 2:14]
 Therefore, notwithstanding our Savior died for us,
 we are yet by nature in a miserable and undone condition,
 in captivity to our souls`' enemy, unless we experience the second Adam,
-the Lord from heaven, that live-giving Spirit,
+the Lord from heaven, that life-giving Spirit,
 to quicken our souls and make us alive to God again,^
 footnote:[1 Corinthians 15:45-47, Ephesians 2:1-5, Colossians 2:13, Romans 8:11,
 Ephesians 5:13-14]
@@ -211,7 +211,7 @@ footnote:[Ephesians 2:3 and 5:6]
 and abhor ourselves therefore,
 and under this living sense (wherein things appear with a very different
 aspect than before) can cry out to God for deliverance therefrom,
-with such and inward heartfelt sorrow as works a true repentance for the same.^
+with such an inward heartfelt sorrow as works a true repentance for the same.^
 footnote:[2 Corinthians 7:10]
 
 [.alt.centered]
@@ -251,7 +251,7 @@ footnote:[Malachi 3:2-3]
 to wash us and make us clean that we may have right to an inheritance in Him,
 that being cleansed and sanctified He may take up His abode with us,
 exercise His kingly power, and work in us both to will and to do of His good pleasure.^
-footnote:[Luke 3:16-17, Romans 15:16, John 13:1,8 Thessalonians 5:23,
+footnote:[Luke 3:16-17, Romans 15:16, John 13:8, 1 Thessalonians 5:23,
 1 Corinthians 1:2, John 14:23, Hebrews 13:21, Philippians 2:13]
 
 The mind being thus disentangled, and having cast off its former yoke,
@@ -294,8 +294,8 @@ and every secret thing will be made manifest,
 God will be justified and clear of the blood of all men.
 Indeed, then every mouth will be stopped,
 and every man`'s condemnation will be of himself
-for having rejected the day of his visitation,
-wherein God calls to man and offers to be reconciled to him for resisting the strivings,
+for having rejected the day of his visitation
+(wherein God calls to man and offers to be reconciled to him), for resisting the strivings,
 and slighting the reproofs of His Spirit,
 which in matchless mercy He has given man to instruct him,
 and to show and lead him in the way of life and peace.^
@@ -370,10 +370,10 @@ yet this new-birth is the indispensable qualification,
 and true distinguishing mark of those that are really in Him.
 "`He that is in Christ is a new creature, old things are past away,
 behold all things are become new.`"^
-footnote:[2 Corinthians 5:17, Galatians 6:15,]
+footnote:[2 Corinthians 5:17, Galatians 6:15]
 John says, "`He that says he abides in Him,
 ought himself also so to walk even as He walked.`"^
-footnote:[1 John 2:6. and 3:7-9]
+footnote:[1 John 2:6 and 3:7-9]
 
 [.alt.centered]
 === All is by Grace, but Grace offers no Liberty to the Flesh
@@ -442,7 +442,7 @@ These things may easily be spoken and comprehended in the understanding,
 but to experience them fulfilled in ourselves is our highest concern,
 and only this can make us sharers in them.
 The essence of Christianity does not consist in having our heads stuffed with knowledge,
-but to have our hearts filled with divine love,
+but in having our hearts filled with divine love,
 which animates and empowers us to diligence,
 and inspires us with courage and power to observe and perform the will of God.^
 footnote:[John 14:21-23]
@@ -463,7 +463,7 @@ Indeed few know their fallen souls restored from their first state in Adam,
 and raised to a state where they may both perceive the things of God,
 receive power to work His will, experience their minds redeemed,
 and know that power vanquished which formerly led them captive,
-having being leavened by the heavenly gift into its own nature.
+having been leavened by the heavenly gift into its own nature.
 This is the very life and marrow of that religion about
 whose external parts the world is filled with noise;
 and so it is the proper and most necessary business of our
@@ -528,7 +528,7 @@ and entering finally into the joy of our Lord.^
 footnote:[Matthew 25:14-30]
 Our opposers themselves also claim to have the Spirit and grace of God,
 or else why is there so much praying for its assistance,
-and those polished discourses about it with which they sometimes enthrall their auditory.
+and those polished discourses about it with which they sometimes enthrall their auditory?
 We charitably hope this is more sincere than only to beautify and recommend
 their sermons to the hearers as a subject they cannot well avoid,
 seeing that the Scriptures are so full of that language.
@@ -569,7 +569,7 @@ Is there not something in all that (as it were) reasons with them,
 discovering the evil of their ways, secretly calling to them to come out of it,
 begetting desires and inclinations sometimes to seek
 after God and to make their peace with Him?
-Now since man in His mere natural state is totally dead and fallen from
+Now since man in his mere natural state is totally dead and fallen from
 God to such a degree that he cannot of himself think a good thought;^
 footnote:[Genesis 6:5; 8:21]
 and since God is the only essential good,
@@ -594,7 +594,7 @@ nor produce effects of a nature more sublime than its own origin.
 Besides,
 it is very clear and evident from Scripture that
 the mind of man is often enlightened by a light^
-footnote:[Job 24:13, Ps. 18:28, John 1:2,9 Corinthians 4:4-6]
+footnote:[Job 24:13, Ps. 18:28, John 1:2, 9; 2 Corinthians 4:4-6]
 superior to that of mere reason,
 and that man by the utmost power and extent of human reason and speculation,
 (though he may arrive to implicit knowledge that there is a God,
@@ -604,7 +604,7 @@ concurrence of a divine and supernatural power.
 For though the mind of man as a rational being is
 that capacity or candle that can be enlightened,
 yet it is Christ that must enlighten it^
-footnote:[Romans 1:19-2 Corinthians 4:6, Proverbs 20:27, Luke 24:45, John 1:9,
+footnote:[Romans 1:19, 2 Corinthians 4:6, Proverbs 20:27, Luke 24:45, John 1:9,
 Ephesians 5:13-14]
 so as to give us a true discerning of those things that appertain to Him and His Kingdom;
 and by adhering and yielding obedience to its discoveries,
@@ -616,7 +616,7 @@ so no man knows the things of God but the Spirit of God;
 and that the natural man neither knows nor receives the things
 of the Spirit of God because they are spiritually discerned,
 and for that purpose they had received the Spirit which is of God.^
-footnote:[Ps. 36:9, Proverbs 4:1,18 Corinthians 2:10 to the end of the chapter.]
+footnote:[Ps. 36:9, Proverbs 4:18, 1 Corinthians 2:10 to the end of the chapter.]
 The light of nature is occupied with natural objects,
 with those things that are within its own region, acting within its own proper sphere,
 but it cannot reach to that knowledge of God which is life eternal unless our
@@ -694,7 +694,7 @@ Blessed will they be who rightly employ it and experience its increase,
 and give place and room to this seed of the kingdom in their hearts.
 And though it may appear at first contrary to the expectations of man--seeming little,
 low and contemptible,^
-footnote:[Mathew 13:31-32]
+footnote:[Matthew 13:31-32]
 scarcely regarded among the things with which men`'s minds
 are filled--yet if he will but join his will to it,
 that it may exert its power and force in him, it will grow and increase.
@@ -728,13 +728,13 @@ utility of the teachings of this holy unction sent into our hearts,^
 footnote:[1 John 2:20,27]
 and in believing that, though Christ is in His glorified body in Heaven,
 yet He is also present in the hearts of His people?^
-footnote:[John 14:17,20,23 and 17:23, 26, Isaiah 57:15-2 Corinthians 6:16,
+footnote:[John 14:17,20,23 and 17:23, 26, Isaiah 57:15, 2 Corinthians 6:16,
 Proverbs 8:31]
 For He is King of Saints, and shall He not then rule in them?
 
 The high and holy One that inhabits eternity,
 has promised to dwell also with the humble and contrite,^
-footnote:[Isiah 57:15]
+footnote:[Isaiah 57:15]
 to revive and comfort them.
 And shall He not, whose presence fills heaven and earth,
 be present in the heart of man as well?
@@ -799,7 +799,7 @@ What made Paul desire that our Lord Jesus Christ might be with Timothy`'s spirit
 if he thought such a thing was impossible?^
 footnote:[2 Timothy 4:22; 1 John 4:13]
 Do not all Christians acknowledge the Spirit of Christ, who is the anointed One,
-to be _in_ His people.
+to be _in_ His people?
 How then can He be absent?
 Is the fact that it is a mystery, far beyond our ability to conceive,
 a sufficient argument that it is therefore not so?
@@ -809,13 +809,13 @@ rather than interpose with our fine and curious speculations?--not
 prying unnecessarily into things that are too high for us,
 but remembering that the secret things belong to God, and that those who know most here,
 know only in part the things that are invisible, and see them but as in a mirror.^
-footnote:[1 Corinthians 13:12-9]
+footnote:[1 Corinthians 13:9, 12]
 Shall men who neither understand themselves,
 nor have any intuitive knowledge of their essences,
 or even the lowest things with which nature everywhere presents us,
 which are obvious to our senses; should these, I say,
 yet aspire to know things far more inscrutable,
-and undertake to explain that which is beyond the reach of the most gifted wits to penetrate.
+and undertake to explain that which is beyond the reach of the most gifted wits to penetrate?
 
 [.alt.centered]
 === Christ Able to Set Free from the Power of Sin in this Life
@@ -837,7 +837,7 @@ and give him power to forsake the devil and all his works, etc.
 We find it consistent with Scripture, and with the gospel-dispensation,
 to believe that those who are regenerated and born again of the Spirit,
 have through the Spirit mortified the first carnal and corrupt nature^
-footnote:[Romans 6:11,2,6,7 Peter 1:4]
+footnote:[Romans 6:2, 6-7, 11; 2 Peter 1:4]
 which cannot please God; and if this is dead, and slain, and buried too,
 surely then it no longer lives, but the mind is at liberty,
 and restored to act in newness of life, to walk after the Spirit,
@@ -853,7 +853,7 @@ duties or performances in the will of man,
 nor entertaining the most refined opinions in religion can administer,
 short of the law of the Spirit of Christ in their hearts--it is for lack of this, I say,
 that people are so very apprehensive of the difficulty,
-and quick to call it it an impossibility, for man to live a holy righteous life;
+and quick to call it an impossibility, for man to live a holy righteous life;
 which yet is so necessary to our salvation,
 that we are told that without holiness we can neither enter the kingdom of heaven,
 nor see God.^
@@ -890,7 +890,7 @@ which alone can work the will of God.
 We request our piously-inclined neighbors to seriously weigh and consider
 the absolute necessity there is for every true Christian thus to experience
 their minds molded and fashioned anew by the power and Spirit of Christ^
-footnote:[Colossians 3:10-11;]
+footnote:[Colossians 3:10-11]
 working mightily in them, in order to please God in a holy and righteous life,
 escaping the corruption that is in the world through lust.
 And knowing that though this is far more quickly apprehended as
@@ -923,7 +923,7 @@ it is through our own insincerity, negligence, or omission.
 === God`'s Universal Love; and Man`'s Ability to Reject it.
 
 Nor is it a "`dangerous heresy`" that we (with very many other professors of
-Christianity) believe in the universality of the love of God extended all mankind.
+Christianity) believe in the universality of the love of God extended to all mankind.
 For we read in Scripture that God is good to all,
 and that His mercies extend to all the works of His hands;^
 footnote:[Ps. 145:9]
@@ -1008,7 +1008,7 @@ him that has not deserved to be punished.
 For Your power is the beginning of righteousness, and because You are the Lord of all,
 it makes You to be gracious unto all.`"]
 And having plainly stated that He has no pleasure in the death of him that dies,^
-footnote:[Ezekiel 18:23, Wisdom of Solomon 11:23-24]
+footnote:[Ezekiel 18:32, Wisdom of Solomon 11:23-24]
 it seems absurd to suggest that He nevertheless created
 the greatest part of mankind with a design to damn them,
 unprovoked thereto, without ever offering them salvation;
@@ -1029,7 +1029,7 @@ that whosoever believes in Him should not perish;^
 footnote:[John 3:14-16]
 but He also draws them,^
 footnote:[John 12:32; 6:44-45]
-and as they are willing to receive it.
+and as they are willing to receive it,
 He touches them with that Divine Magnet which alone can incline and empower
 them effectually to turn to the source of all true happiness.
 
@@ -1140,15 +1140,15 @@ fall away (who I suppose none will deny to have been in a state of grace)?
 The Church of Ephesus was threatened to have their candlestick
 removed if they did not repent and do their first works;
 and that of Laodicea was near to being spewed out of his mouth.^
-footnote:[Revelation 2:3,5:16]
+footnote:[Revelation 2:5; 3:16]
 And who can say those foolish virgins in the parable were not once in a state of grace,
 whose lamps were previously lit, trimmed and burning;
-for how else could they properly be said to have gone out to meet the Bridegroom?^
-footnote:[Matthew 25:1]
+for how else could their lamps properly be said to have gone out?^
+footnote:[Matthew 25:8]
 Or who can say that those were not called by saving
 grace in whose hearts the heavenly seed sprung up,
 and for a time prospered, until the briars and thorns,
-the cares and concerns about the things of this life, choked it.^
+the cares and concerns about the things of this life, choked it?^
 footnote:[Luke 8:7-8, 14-15]
 Clearly,
 it was not that they had no day of visitation from God wherein
@@ -1304,7 +1304,7 @@ just before been acknowledged to be of divine authority.
 And we also find that the apostles tolerated the believing Jews to live
 in certain rites and ceremonies of the Mosaic law for a time,^
 footnote:[i.e. temple ceremonies, washings, circumcision, purification rites,
-physical separation from Gentles, anointing with oil,
+physical separation from Gentiles, anointing with oil,
 avoiding blood and meat that had been strangled, etc.]
 notwithstanding the Messiah had already come in the flesh and abrogated them;
 so difficult it was to disengage people from those
@@ -1346,7 +1346,7 @@ and translated them into the kingdom of his dear Son;^
 footnote:[Acts 26:18; Colossians 1:13]
 it is _this_ that is of absolute necessity to our salvation.
 Paul did not then baptize simply because some others did it (which yet is as
-real a commission as perhaps any can pretend to have now-a-days.) And it is for
+real a commission as perhaps any can pretend to have now-a-days). And it is for
 this reason that we sometimes say of baptism what Paul said of circumcision:
 "`For in Christ Jesus neither baptism nor no-baptism avails anything,
 but a new creation.`"
@@ -1378,7 +1378,7 @@ though the practitioners of it often reproach us for the neglect of it.
 But that which makes the loudest outcry of all is our disuse
 of the sacrament (so called) of bread and wine.
 This is that "`pestilent mortal error`" that, in our opposer`'s opinion,
-renders us worse then the papists.
+renders us worse than the papists.
 But whether such words have been justly bestowed upon us,
 we desire our sober neighbors to consider--not judging by hear-say,
 or by an implicit belief in what others say about us.
@@ -1419,7 +1419,7 @@ and therefore sacred, though to others they may appear of less importance; indee
 this is a practice that is a great shame among people professing Christianity.
 Nor do we judge or condemn those that are found in the practice
 either of this or water-baptism as it was primitively used,
-whose sober, Christian, circumspect lives witnesses to their sincere intentions herein,
+whose sober, Christian, circumspect lives witness to their sincere intentions herein,
 who may be conscientiously tender in it, and fearful to omit it,
 till they are otherwise fully persuaded.
 But as for us,
@@ -1494,7 +1494,7 @@ if bread and wine had been discontinued then (when anointing
 with oil and concern over strangled food was laid down),
 would not most Christians feel easier in omitting it today?
 For tradition, custom, and education,
-makes greater impressions on men`'s minds than we are perhaps sensible of;
+make greater impressions on men`'s minds than we are perhaps sensible of;
 nor is it an easy task at first to move men away from those
 things to which they have thus been securely fastened.
 
@@ -1542,7 +1542,7 @@ and encourage it wherever it appears, and hate vice and evil in all,
 and disapprove of it everywhere,
 and make this the measure of their Christian charity
 (rather than various opinions on lesser matters),
-it would bring us nearer together, and more advanced in true piety,
+it would bring us nearer together, and do more to advance true piety,
 than all the contending about different apprehensions in things far less essential.
 
 God, who regards not names, but natures, knows among all nations and people who are His;
@@ -1612,7 +1612,7 @@ and our profession of Christ shall profit us nothing,
 but we shall lie down in sorrow at last.
 For none are Christ`'s, but those that have His Spirit, and are influenced by it.
 Nor are any children of God, but those that are led by the Spirit of God;^
-footnote:[Romans 8:14-9]
+footnote:[Romans 8:9, 14]
 which begets in the mind a detestation of all sin and evil, and a love to purity,
 goodness and virtue.
 
