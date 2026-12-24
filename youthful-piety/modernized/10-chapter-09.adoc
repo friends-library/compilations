@@ -132,7 +132,7 @@ until the declining state of his health produced much anxiety in the minds of hi
 In the fifth month 1825, he was too unwell to continue his usual occupations.
 He often appeared very thoughtful in reference to the great work of the soul`'s salvation,
 and in conversation with one of his brothers remarked,
-that although he sometimes could acknowledge to the goodness of the Almighty,
+that although he sometimes could acknowledge the goodness of the Almighty,
 yet at others, he found great difficulty in bringing his mind into settlement.
 It was, however, consoling to observe,
 as the symptoms of his disorder became more alarming,
@@ -187,9 +187,9 @@ but I have not worshipped my heavenly Father as I ought.`"
 
 On the 5th of the ninth month,
 this patient sufferer was evidently enduring the pressure of severe disease,
-and after laying quietly awhile, with a countenance expressive of heavenly serenity,
+and after lying quietly awhile, with a countenance expressive of heavenly serenity,
 he said, "`I trust I have a well grounded hope of a better inheritance;
-but it is all of mercy-great mercy--It is not by
+but it is all of mercy--great mercy--It is not by
 works of righteousness which we have done,
 no, no, but according to his mercy he saves us,
 or where would be my hope--Oh! how precious is this love of Jesus!
@@ -209,8 +209,8 @@ I think I had rather go now.`"
 
 On the 25th of ninth month, after having passed a very distressing night, from coughing,
 he said, "`I often try to get down to the source of patience,
-but am so weak--though I think I may exclaim, "`Bless the Lord, O my soul,
-for his mercies are ever new.`"
+but am so weak--though I think I may exclaim, '`Bless the Lord, O my soul,
+for his mercies are ever new.`'`"
 Many times, when tried with severe pain,
 he prayed for patience and strength to endure the allotted conflicts.
 During the following day he was evidently sinking, and expressed very little,
@@ -316,7 +316,7 @@ he turned his mind and meditations more earnestly towards heaven and heavenly th
 often praying with fervency to the Lord,
 and offering thanksgiving and praises to his holy name.
 He was entirely given up to the dispensations of an all-wise Providence, saying,
-"`I am resigned to what God pleases.`"
+"`I am resigned to what God pleases.
 He knows what is best--I would live, if it pleased Him, that I might serve Him; but,
 O Lord, not my will but your will be done.`"
 
@@ -335,7 +335,7 @@ than in all my life before.`"
 
 Taking something one night just before going to rest,
 he sat up and reverently prayed thus--"`O Lord God! whose Son said to his disciples,
-'`Whatsoever you ask in my name, you shall receive, I pray you in his name,
+'`Whatsoever you ask in my name, you shall receive,`' I pray you in his name,
 bless this to me this night, and give me rest, if it be your blessed will, O Lord.`"
 This supplication was mercifully answered, and he passed a comfortable night,
 which he thankfully acknowledged.
@@ -461,15 +461,15 @@ and not sufficiently realizing his power and willingness to save.`"
 In the eighth month, she was removed from Leominster,
 where she had been staying some time, to the residence of her father,
 respecting which she thus writes:
-"`It has been thought best for me to return to my beloved family, and new among them,
-I desire to give up my whole heart to the; solemn work of preparation,
+"`It has been thought best for me to return to my beloved family, and now among them,
+I desire to give up my whole heart to the solemn work of preparation,
 whether it be for life or death;
 to seek more and more the fulness of the blessing of the gospel.
 The night before I left Leominster was one of refreshment to my spirit;
 one precious promise after another was recalled to my remembrance,
 to my unspeakable comfort, and I was enabled to commit myself and all dear to me,
-unto the Lord, Then, in sincerity of soul, I cried, "`I come to you +++[+++O Lord,]
-to be made whatsoever is pleasing in your sight.`"
+unto the Lord. Then, in sincerity of soul, I cried, '`I come to you +++[+++O Lord,]
+to be made whatsoever is pleasing in your sight.`'`"
 
 Ninth month 5th. "`In my time of retirement I earnestly
 sought ability to watch unto prayer;
@@ -478,7 +478,7 @@ many and ardent longings were felt after heavenly good.
 In the afternoon and evening I suffered much from unwatchfulness;
 but before I closed my eyes to sleep,
 I was strengthened to approach the footstool of mercy,
-and to feel the unspeakable privilege of having`' an Advocate with the Father.`"
+and to feel the unspeakable privilege of having '`an Advocate with the Father.`'`"
 
 She was, from conviction, closely attached to the principles of the Society of Friends,
 and often was her spirit clothed with mourning at the inconsistency of many of its members.
@@ -488,7 +488,7 @@ and she felt it cause for regret that some who were looked up to as examples
 should so widely depart from that simplicity in the furniture of their houses.
 "`O, I do wish,`" she would exclaim, "`that Friends were more simple.`"
 
-From the 13th of second month, 1837,
+From the 13th of second month, 1838,
 she was wholly confined to a recumbent posture and almost entirely to her bed.
 In reference to the state of her mind, she remarked on the 21st,
 "`My body has again been brought very low, but I have been most tenderly dealt with.
@@ -496,7 +496,7 @@ Last night was a restless one, but I was unspeakably happy.
 No doubt appeared to darken the future,
 and I was favoured to feel entire resignation to the divine will.`"
 To one of her brothers she said, in taking leave of him,
-"`Do not think of me as I am now, in a state of suffering, but think,
+"`Do not think of me as I am now, in a state of suffering, but think
 of me as a joyful partaker of the grace of life though very unworthy.
 O do not weep for me--I am very happy--our separation may be a very short
 one--Oh! look forward to the time when we shall meet again.
@@ -596,7 +596,7 @@ I have not been so watchful as I ought to have been,
 but I hope all my sins are now forgiven me, through Jesus Christ,
 who died upon the cross.
 Read the Scriptures more than you have done; also Friends`' books,
-particularly Barclay`'s [.book-title]#Apology#--He frequently said he
+particularly Barclay`'s [.book-title]#Apology#.`" He frequently said he
 thought Barclay`'s [.book-title]#Apology# was not enough read;
 that every member of the Society of Friends should read it carefully; adding,
 that he had received much instruction from it.
@@ -640,7 +640,7 @@ object of my life should be to prepare for another.`"
 
 On the 17th of twelfth month, 1840, she remarked,
 "`It is very humiliating to be brought so low in so short a time;`" and on the 22nd,
-in allusion to an attack of fainting which, threatened her dissolution, she said,
+in allusion to an attack of fainting which threatened her dissolution, she said,
 "`I thought I was going--Oh! how dreadful must such a change be to those
 who are not prepared for it--I hope my faith will not become weak.
 I felt that if I had gone +++[+++then,]
@@ -670,7 +670,7 @@ her reply was "`No--for patience to be enabled to bear it.`"
 On the 14th she said to her mother, "`O, I have cause to praise the Lord;
 He has assured me my end shall be peace`"--and a few days after,
 "`I am a poor creature both in body and mind.
-Is it not said, '`God shall wipe away all tears from our eyes?
+Is it not said, '`God shall wipe away all tears from our eyes`'?
 And there is another encouraging passage,
 '`I will never leave you nor forsake you`'--yet it
 seems very trying to me to feel so much desertion,
@@ -683,7 +683,7 @@ I looked to him, and saw him full of love.`"
 On the 30th she exclaimed,
 "`O that I could praise the Lord! that I could feel my heart expand with love to Him,
 as I used to do in health; but this is not permitted--what a privation!`"
-The 5th of sixth month, symptoms of approaching +++[+++dissolution were apparent,
+The 5th of sixth month, symptoms of approaching +++[+++dissolution] were apparent,
 and her few remaining days were mostly passed in great suffering;
 but her patience was mercifully renewed from time to time,
 and she often joyfully anticipated a release from the afflicted tabernacle.
@@ -705,7 +705,7 @@ let me to your bosom fly`"--desiring that the rest of the hymn might be read to 
 
 Alluding to her being apparently so nearly gone, she said,
 "`I do not know that I have anything more to say or do;
-the Lord loves me--when will he take me?
+the Lord loves me--when will he take me?`"
 Again, "`How happy I am, though suffering so much! but what is +++[+++suffering]
 compared with the glory that shall be revealed.`"
 At another time, "`Precious in the sight of the Lord is the death of his saints:
@@ -751,7 +751,7 @@ During an illness of six months`' continuance,
 a considerable portion of which time she was confined to her bed,
 and suffered much from bodily weakness, not a murmur escaped her.
 On one occasion she observed,
-"``"Tis all in wisdom that I am thus afflicted--for I felt before I was taken ill,
+"``'Tis all in wisdom that I am thus afflicted--for I felt before I was taken ill,
 that I was getting high; and if things had continued to prosper with me,
 I believe I should have got very high--so that `'tis
 all in wisdom I am to be taken away.`"
@@ -866,7 +866,7 @@ On the 20th he was taken home, without amendment,
 and next morning the shortness of his breathing, and other symptoms,
 evinced that his end was not far distant.
 He said, "`O, if my day`'s work were done, glad should I be to be gone.
-It would be joyful--joyful.
+It would be joyful--joyful.`"
 He appeared at a loss for strength and for words to express
 his delight at the prospect of an early release,
 and addressing those present, said,
